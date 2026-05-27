@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "62825129432",
+    "project_id": "benzboy-fashion-store",
+    "storage_bucket": "benzboy-fashion-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62825129432:android:0549151232b1101846fead",
+        "android_client_info": {
+          "package_name": "com.example.benzboy_fashion_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "62825129432-tte1frikhdnp4p7q3ko7m7s0ferdnmf2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.benzboy_fashion_store",
+            "certificate_hash": "9e392c382a9d1dffb1de21049fca06e11d0c688f"
+          }
+        },
+        {
+          "client_id": "62825129432-ncbtmjm9722sf8svg697ug1mui7sk547.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAD4_WBeSjvlZenkhGsatGZSEJda5C7xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "62825129432-ncbtmjm9722sf8svg697ug1mui7sk547.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
